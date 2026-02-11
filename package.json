@@ -1,5 +1,5 @@
 {
-  "name": "@jayarrowz/mcp-osrs",
+  "name": "@iflow-mcp/jayarrowz-mcp-osrs",
   "version": "0.7.2",
   "description": "MCP server for Old School RuneScape Wiki API",
   "license": "MIT",
@@ -8,7 +8,7 @@
   "bugs": "https://github.com/jayarrowz/mcp-osrs/issues",
   "type": "module",
   "bin": {
-    "mcp-osrs": "dist/index.js"
+    "iflow-mcp-jayarrowz-mcp-osrs": "dist/index.js"
   },
   "files": [
     "dist"
